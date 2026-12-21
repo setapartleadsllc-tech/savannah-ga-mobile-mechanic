@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://setapartleadsllc-tech.github.io/savannah-ga-mobile-mechanic/sitemap.xml

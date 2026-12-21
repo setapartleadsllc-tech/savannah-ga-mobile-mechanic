@@ -1,1 +1,0 @@
-# savannah-ga-mobile-mechanic
